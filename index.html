@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ritanika prototipi</title>
+    <meta
+      name="claude:search"
+      content="Ritanika oyununun oynanabilir topdown prototipi. Beş bıdık faction'ı haritada kendi kendine savaşır; oyuncu her seviyede üç karttan birini bir faction'a sürükleyip dengeyi kurmaya çalışır. Deniz ortasındaki adada renkli krallıklar, çatlayan savaş alanları, barbar akını, deprem ve tsunami gibi rastgele olaylar, yakınlaştırma, küçük harita, hız düğmeleri ve denge ayar paneli var. Autobattler, simülasyon, kart oyunu."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap"
+    />
+    <script type="module" crossorigin src="./assets/index-BsQljIAk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-bMN0Necx.css">
+  </head>
+  <body>
+    <header id="top">
+      <h1>Ritanika <small id="ver"></small></h1>
+      <div id="lv">
+        <p><span id="lvT">Seviye 1</span><span id="tm">0:00</span></p>
+        <div id="bar"><i></i></div>
+      </div>
+      <div id="sp" role="group" aria-label="Oyun hızı">
+        <button id="s0" aria-label="Duraklat">II</button><button id="s1">1x</button><button id="s2">2x</button
+        ><button id="s3">3x</button>
+      </div>
+      <button id="gear">Ayarlar</button><button id="quit">Menü</button>
+    </header>
+    <main id="stage">
+      <canvas id="gl" aria-hidden="true"></canvas><canvas id="map" aria-label="Topdown savaş haritası"></canvas>
+      <canvas id="mini" aria-label="Küçük harita" hidden></canvas>
+      <div id="zoom">
+        <button id="zi" aria-label="Yakınlaş">+</button><button id="zo" aria-label="Uzaklaş">−</button
+        ><button id="zf" aria-label="Haritayı sığdır">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <path d="M2 6V2h4M12 2h4v4M16 12v4h-4M6 16H2v-4" />
+          </svg>
+        </button>
+      </div>
+      <div id="ctl" hidden>
+        <img alt="" id="ctlI" /><span><b id="ctlN"></b> <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ile yürüt</span
+        ><button id="ctlX">Bırak (Esc)</button>
+      </div>
+      <div id="evs" aria-label="Süren olaylar"></div>
+      <div id="note" role="status" hidden></div>
+      <button id="newv" hidden>Yeni sürüm geldi, yenile</button>
+      <div id="toast" style="opacity: 0" role="status"></div>
+      <section id="pick" hidden>
+        <b id="pickS" aria-hidden="true" hidden></b>
+        <h2 id="pickT" aria-live="polite">Bir kartı faction'a sürükle</h2>
+        <div id="cards"></div>
+      </section>
+      <section id="info" class="panel" hidden></section>
+      <section id="set" class="panel" hidden></section>
+      <section id="end" hidden></section>
+      <section id="menu" aria-label="Menü" hidden></section>
+    </main>
+    <footer id="fac"></footer>
+  </body>
+</html>
