@@ -2,20 +2,36 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <title>Ritanika prototipi</title>
+    <title>Ritanika</title>
     <meta
-      name="claude:search"
-      content="Ritanika oyununun oynanabilir topdown prototipi. Beş bıdık faction'ı haritada kendi kendine savaşır; oyuncu her seviyede üç karttan birini bir faction'a sürükleyip dengeyi kurmaya çalışır. Deniz ortasındaki adada renkli krallıklar, çatlayan savaş alanları, barbar akını, deprem ve tsunami gibi rastgele olaylar, yakınlaştırma, küçük harita, hız düğmeleri ve denge ayar paneli var. Autobattler, simülasyon, kart oyunu."
+      name="description"
+      content="Beş bıdık ordusu haritada kendi kendine savaşır. Kartları dağıtıp dengeyi koru ya da arkadaşlarınla oda kur, son kalan sen ol."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ritanika" />
+    <meta property="og:title" content="Ritanika" />
+    <meta
+      property="og:description"
+      content="Beş bıdık ordusu haritada kendi kendine savaşır. Kartları dağıt ya da arkadaşlarınla oda kur, son kalan sen ol."
+    />
+    <meta property="og:url" content="https://kingthesuspect.github.io/ritanika/" />
+    <meta property="og:image" content="https://kingthesuspect.github.io/ritanika/onizleme.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0c2329" />
+    <link rel="icon" type="image/png" href="./ikon.png" />
+    <link rel="apple-touch-icon" href="./ikon-ios.png" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-BlJD5UG1.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-s6_yMf8i.css">
+    <script type="module" crossorigin src="./assets/index-4RPh6j9G.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cq5Li0sj.css">
   </head>
-  <body>
+  <body class="menu">
     <h1 class="sr">Ritanika</h1>
     <header id="top">
       <div id="lv">
@@ -105,6 +121,7 @@
       <div id="ban" role="status" hidden></div>
       <section id="info" class="panel" hidden></section>
       <section id="set" class="panel" hidden></section>
+      <section id="pref" class="panel" hidden></section>
       <section id="end" hidden></section>
       <section id="stats" class="panel" hidden></section>
       <button id="toPick">Kart geldi, seç</button>
