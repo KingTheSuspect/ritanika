@@ -28,8 +28,10 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-wxAEJ3kK.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CDmPinN3.css">
+    <script type="module" crossorigin src="./assets/index-DG-BHeCn.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-P3Pd_6ND.js">
+    <link rel="modulepreload" crossorigin href="./assets/maps-DO9pGp7Z.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CG2oZlHY.css">
   </head>
   <body class="menu">
     <h1 class="sr">Ritanika</h1>
@@ -48,6 +50,7 @@
           <button id="s2" aria-label="2x hız" title="2x (2 tuşu)">2x</button>
           <button id="s3" aria-label="3x hız" title="3x (3 tuşu)">3x</button>
           <button id="s4" aria-label="4x hız" title="4x (4 tuşu)">4x</button>
+          <button id="hiz" aria-label="Oyun hızı">1x</button>
         </div>
         <div class="slab">
           <button id="stat" aria-label="İstatistikler" title="İstatistikler">
@@ -76,7 +79,8 @@
       </div>
     </header>
     <main id="stage">
-      <canvas id="gl" aria-hidden="true"></canvas><canvas id="map" aria-label="Topdown savaş haritası"></canvas>
+      <canvas id="gl" aria-hidden="true"></canvas><canvas id="crowd" aria-hidden="true" hidden></canvas>
+      <canvas id="map" aria-label="Topdown savaş haritası"></canvas>
       <canvas id="mini" aria-label="Küçük harita" hidden></canvas>
       <div id="zoom" class="slab">
         <button id="zi" aria-label="Yakınlaş">
@@ -103,8 +107,9 @@
         </button>
       </div>
       <div id="ctl" class="slab" hidden>
-        <img alt="" id="ctlI" /><span><b id="ctlN"></b> <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ile yürüt</span
-        ><button id="ctlX">Bırak (Esc)</button>
+        <img alt="" id="ctlI" /><span
+          ><b id="ctlN"></b><span class="tus"> <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ile yürüt</span></span
+        ><button id="ctlX">Bırak<span class="tus"> (Esc)</span></button>
       </div>
       <div id="skills" role="group" aria-label="Şeytan'ın yetenekleri" hidden></div>
       <div id="evs" aria-label="Süren olaylar"></div>
@@ -120,6 +125,7 @@
         <p id="pickH" class="ol"></p>
         <button id="pickX" hidden>Kartları gizle, yalnızca izle</button>
         <div id="cards"></div>
+        <div id="kime" hidden></div>
       </section>
       <div id="det" role="tooltip" hidden></div>
       <div id="ban" role="status" hidden></div>
